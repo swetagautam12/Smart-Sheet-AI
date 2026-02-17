@@ -138,7 +138,7 @@ If the site doesn’t load immediately, wait a moment and refresh.
 4. The app will start at your configured ports default on localhost: `frontend:5173, backend:3000`.
 
 ---
-
+`
 ## 🔑 Environment Variables
 
 ### Frontend

@@ -1,8 +1,8 @@
-# Notes Drill
+# Smart-Sheet AI
 
-Notes Drill is an AI-powered learning assistant that turns raw documents into structured learning assets — quizzes, flashcards, summaries, and focused Q&A — instead of passive reading.
+Smart-Sheet AI is an AI-powered learning assistant that turns raw documents into structured learning assets — quizzes, flashcards, summaries, and focused Q&A — instead of passive reading.
 
-Unlike generic AI note tools, all outputs in Notes Drill are strictly constrained to the uploaded document, ensuring accuracy and explainability.
+Unlike generic AI note tools, all outputs in Smart-Sheet AI are strictly constrained to the uploaded document, ensuring accuracy and explainability.
 
 This project was built to explore production-style AI integration.
 
@@ -106,8 +106,8 @@ If the site doesn’t load immediately, wait a moment and refresh.
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/sanskritiigarg/Notes-Drill.git
-   cd Notes-Drill
+   git clone https://github.com/jain-sarvagya/Smart-Sheet-AI
+   cd Smart-Sheet-AI
    ```
 
 2. **Install Dependencies**
